@@ -8,6 +8,7 @@
 // console.log(process.platform);
 // console.log(global.Lnumber);
 // global.Lnumber = "51";
+hhh
 
 // console.log(global.Lnumber);
 // process.on('exit',function(){
